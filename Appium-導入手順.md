@@ -8,15 +8,15 @@ http://appium.io/getting-started.html
 
 ### Debian
 
-https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager
+nodejs を直接インストールすると、後に npm で sudo 権限が必要となったが、
+sudo 権限で appium をインストールするとエラーになるという問題があった。
+そのため npm で sudo 権限が不要になるように nvm を使うことにした。
 
-root 権限で以下を実行
+#### nvm を使用
 
-```
-apt-get install curl
-curl -sL https://deb.nodesource.com/setup | bash -
-apt-get install -y nodejs
-```
+http://codedehitokoto.blogspot.jp/2012/03/sudo-npm-install-g.html
+v0.12.4 をインストール
+
 
 ### Windows
 
