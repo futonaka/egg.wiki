@@ -27,3 +27,9 @@ https://nodejs.org/download/
 ```
 $ npm install -g appium
 ```
+
+## appium をバックグラウンドで実行
+
+```
+$ appium &
+```
